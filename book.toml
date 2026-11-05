@@ -1,9 +1,9 @@
 [book]
 authors = ["Parker Lamb"]
 language = "en"
-multilingual = false
+#multilingual = false
 src = "src"
-title = "UW Notes & Docs"
+title = "Notes & Projects"
 
 [output.html]
 no-section-label = true

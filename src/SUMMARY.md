@@ -7,9 +7,12 @@
 - [Using the PIC16F88 as an I2C device](projects/pic16/pic16f88.md)
 - [Building an ASCOM frontend for the MRO](projects/f1-tcs/f1-tcs.md)
 
-# Other notes
+# Car restoration
 
-- [Internal combustion engines](notes/combustion_engines/engines.md)
+%%- [Overview](projects/jeep/overview.md)%%
+%%- [Interior](projects/jeep/interior/interior.md)%%
+%%- [Engine](projects/jeep/engine/engine.md)%%
+
 # PHYS 321 - E&M 1
 
 - [Chapter 1 - Relevant Mathematics](notes/phys321/chapter1.md)
