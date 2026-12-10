@@ -70,3 +70,16 @@ function last_history_item; echo $history[1]; end
 abbr -a !! --position anywhere --function last_history_item
 ```
 </details>
+
+<details>
+<summary>
+SSH config file environment normalization
+</summary>
+
+Useful for unusual terminals like Ghostty. Put at the top of `~/.ssh/config`.
+```
+Host * 
+    SetEnv TERM=xterm-256color 
+    LogLevel ERROR
+```
+</details>
